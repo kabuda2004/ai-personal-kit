@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>个人 AI 实战 · 拿来就用</title>
+<style>
+:root{--blue:#1f4e80;--ink:#16324f;--muted:#5b7188;--bg:#eef3f9;--card:#fff;--line:#d6e2ee}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65}
+header{background:var(--blue);color:#fff;padding:26px 18px 20px}
+header .in{max-width:760px;margin:0 auto}
+header h1{margin:0 0 6px;font-size:24px}
+header p{margin:0;font-size:14px;opacity:.9}
+main{max-width:760px;margin:0 auto;padding:16px 14px 40px}
+.note{font-size:13px;color:var(--muted);margin:8px 2px 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 12px;margin:0 0 16px;box-shadow:0 1px 2px rgba(31,78,128,.06)}
+.meta{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--muted)}
+.tag{background:#e7f0fa;color:var(--blue);border-radius:999px;padding:1px 9px}
+.card h2{margin:6px 0 4px;font-size:19px;line-height:1.35}
+.scene{margin:0 0 10px;font-size:14px;color:#3d5670}
+.prompt-box{position:relative}
+pre.prompt{background:#0f2a45;color:#f3f8ff;border-radius:10px;padding:14px 14px 48px;margin:0;white-space:pre-wrap;word-break:break-word;font-size:14px;line-height:1.65;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+button.copy{position:absolute;right:12px;bottom:12px;background:#ffe08a;color:#1a2f45;border:0;border-radius:8px;padding:8px 14px;font-size:14px;font-weight:700}
+button.copy:active{transform:scale(.98)}
+button.copy.done{background:#9be7b4}
+details{margin:10px 0 0;font-size:14px;border-top:1px dashed var(--line);padding-top:8px}
+summary{cursor:pointer;color:var(--blue);font-weight:600}
+details ul{margin:8px 0 2px;padding-left:20px}
+pre.sample{background:#f6f9fd;border:1px solid var(--line);border-radius:8px;padding:10px;white-space:pre-wrap;word-break:break-word;font-size:13px;line-height:1.6}
+.links{font-size:12px;margin:10px 0 0}
+.links a{color:var(--blue)}
+footer{font-size:12px;color:var(--muted);text-align:center;padding:10px 0 30px}
+@media(max-width:420px){pre.prompt{font-size:13px;padding:12px 12px 50px}button.copy{padding:9px 16px}}
+</style>
+</head>
+<body>
+<header><div class="in"><h1>个人 AI 实战 · 拿来就用</h1><p>每期一个能直接用的 AI 工具包。点「复制提示词」，粘贴到你的 AI 对话框。</p></div></header>
+<main>
+<p class="note">共 1 期 · 新的一期在最上面 · 复制后把【方括号】换成自己的内容即可 · 仓库：<a href="https://github.com/kabuda2004/ai-personal-kit">github.com/kabuda2004/ai-personal-kit</a></p>
+<article class="card" id="00-通用四段式骨架" data-slug="00-通用四段式骨架">
+  <div class="meta"><span class="tag">提示词</span><span class="date">常青</span></div>
+  <h2>通用四段式提示词骨架</h2>
+  <p class="scene"></p>
+  <div class="prompt-box">
+    <pre class="prompt" id="p-00-_______">你是一名【角色：如资深运营/英语老师/数据分析师】。
+请帮我完成【任务：一句话说清要什么，如“把下面的会议记录改成 3 条待办”】。
+
+【材料】：
+【把你的原始材料贴在这里；没有材料就写“以下是我的零散想法：……”】
+
+【要求】：
+1. 【必须做到的事，如“只保留事实，不确定的地方写‘待确认’”】
+2. 【格式，如“分点列出，每条不超过 25 字”】
+3. 【不要做的事，如“不要编造数字，不要用空话”】
+
+【验收】：
+输出后请你自己检查一遍：是否满足以上每一条要求？不满足就重写，并告诉我改了哪里。</pre>
+    <button class="copy" type="button" onclick="copyPrompt('p-00-_______', this)">复制提示词</button>
+  </div>
+  
+  
+  <p class="links"><a href="https://github.com/kabuda2004/ai-personal-kit/blob/main/prompts/00-%E9%80%9A%E7%94%A8%E5%9B%9B%E6%AE%B5%E5%BC%8F%E9%AA%A8%E6%9E%B6.md">GitHub 原文件</a> · <a href="https://raw.githubusercontent.com/kabuda2004/ai-personal-kit/main/prompts/00-%E9%80%9A%E7%94%A8%E5%9B%9B%E6%AE%B5%E5%BC%8F%E9%AA%A8%E6%9E%B6.md">Raw</a></p>
+</article>
+<footer>提示词与模板基于公开资料整理，不构成投资、医疗或法律建议；别把身份证号、密码等敏感信息贴给 AI。</footer>
+</main>
+<script>
+function copyPrompt(id, btn){
+  var el = document.getElementById(id); if(!el) return;
+  var text = el.innerText;
+  function done(ok){ if(!ok){ alert('自动复制失败：请长按提示词全选复制'); return; } var old = btn.innerText; btn.innerText = '已复制 ✓'; btn.classList.add('done'); setTimeout(function(){ btn.innerText = old; btn.classList.remove('done'); }, 1800); }
+  if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(text).then(function(){done(true);}, function(){ done(fallbackCopy(text)); }); }
+  else { done(fallbackCopy(text)); }
+}
+function fallbackCopy(text){
+  try { var ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.left='-9999px'; document.body.appendChild(ta); ta.focus(); ta.select(); var ok = document.execCommand('copy'); document.body.removeChild(ta); return ok; } catch(e){ return false; }
+}
+</script>
+</body>
+</html>
