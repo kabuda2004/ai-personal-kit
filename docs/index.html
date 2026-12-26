@@ -37,7 +37,7 @@ footer{font-size:12px;color:var(--muted);text-align:center;padding:10px 0 30px}
 <body>
 <header><div class="in"><h1>个人 AI 实战 · 拿来就用</h1><p>每期一个能直接用的 AI 工具包。点「复制提示词」，粘贴到你的 AI 对话框。</p></div></header>
 <main>
-<p class="note">共 1 期 · 新的一期在最上面 · 复制后把【方括号】换成自己的内容即可 · 仓库：<a href="https://github.com/kabuda2004/ai-personal-kit">github.com/kabuda2004/ai-personal-kit</a></p>
+<p class="note">共 2 期 · 新的一期在最上面 · 复制后把【方括号】换成自己的内容即可 · 仓库：<a href="https://github.com/kabuda2004/ai-personal-kit">github.com/kabuda2004/ai-personal-kit</a></p>
 <article class="card" id="00-通用四段式骨架" data-slug="00-通用四段式骨架">
   <div class="meta"><span class="tag">提示词</span><span class="date">常青</span></div>
   <h2>通用四段式提示词骨架</h2>
@@ -61,6 +61,35 @@ footer{font-size:12px;color:var(--muted);text-align:center;padding:10px 0 30px}
   
   
   <p class="links"><a href="https://github.com/kabuda2004/ai-personal-kit/blob/main/prompts/00-%E9%80%9A%E7%94%A8%E5%9B%9B%E6%AE%B5%E5%BC%8F%E9%AA%A8%E6%9E%B6.md">GitHub 原文件</a> · <a href="https://raw.githubusercontent.com/kabuda2004/ai-personal-kit/main/prompts/00-%E9%80%9A%E7%94%A8%E5%9B%9B%E6%AE%B5%E5%BC%8F%E9%AA%A8%E6%9E%B6.md">Raw</a></p>
+</article>
+<article class="card" id="bill-reconcile" data-slug="bill-reconcile">
+  <div class="meta"><span class="tag">提示词</span><span class="date">2026-12-26</span></div>
+  <h2>年底账单对账与找漏钱提示词</h2>
+  <p class="scene">年底想用 AI 复盘一年开销、手里有微信/支付宝账单文件的普通个人</p>
+  <div class="prompt-box">
+    <pre class="prompt" id="p-bill-reconcile">你是对账助手，不是理财顾问。
+附件是我这一年的【微信/支付宝】账单。
+先别算总支出，按下面五步做，只用表里的数据。
+一、清洗：删掉开头说明行，只留表头和数据。
+收/支为「不计收支」的行单独放一张表，不参与统计。
+二、合并：统一成日期、商户、商品、收支、金额、支付方式、来源。
+去掉交易关闭和全额退款；部分退款用退款额冲减原金额。
+保留一列「原始行号」，不删原始数据。
+三、分类：按【你的常用分类】分，每类给15个关键词。
+固定规则优先：单笔3000元以上的个人转账进「待确认」。
+美团带「买菜」「超市」算购物，带「外卖」算餐饮。
+拿不准的放「待确认」，不要猜。
+四、找漏钱：固定扣款指同商户、同金额、间隔28到35天、连续3次以上。
+房租、话费、水电这类固定生活支出不算固定扣款。
+再查：退款只退一半、同一笔扣两次、手续费和分期服务费。
+五、输出四张表：月度收支、分类占比、可疑扣款、待确认。
+每条结论标「原始行号」，对不回原表的写「待核」，不要编数字。
+最后只给三条下一步动作，每条带一个数字和一个日期。</pre>
+    <button class="copy" type="button" onclick="copyPrompt('p-bill-reconcile', this)">复制提示词</button>
+  </div>
+  <details><summary>看合格输出示例 / 验收标准</summary><pre class="sample">合格输出长这样：开头先给四张表的入口和总数，例如「不计收支 XX 行已剔除；固定扣款 X 项，其中仍在扣 Y 项；待确认 XX 行」。每条可疑记录都带原始行号和金额；最后三条动作各带数字和日期。验收标准：抽三条按行号回原表，金额和日期都对得上；对不上的必须写「待核」，不能补一个数。</pre></details>
+  <details><summary>常见跑偏与修正（3 条）</summary><ul><li>把转账、信用卡还款、零钱通转入转出算进支出——提示词第一步就先剔「不计收支」，跑完先看这一项是否单列。</li><li>分类全凭猜，个人转账被归进购物或人情——写死固定规则和「待确认」，那几十行自己过一遍。</li><li>给了行号却没回查，或把没过完的当月当整月——抽三行按行号回原表核对；当月标明截止日再折算月均。</li></ul></details>
+  <p class="links"><a href="https://github.com/kabuda2004/ai-personal-kit/blob/main/prompts/2026-12-26-bill-reconcile.md">GitHub 原文件</a> · <a href="https://raw.githubusercontent.com/kabuda2004/ai-personal-kit/main/prompts/2026-12-26-bill-reconcile.md">Raw</a></p>
 </article>
 <footer>提示词与模板基于公开资料整理，不构成投资、医疗或法律建议；别把身份证号、密码等敏感信息贴给 AI。</footer>
 </main>

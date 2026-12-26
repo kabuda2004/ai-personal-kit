@@ -8,6 +8,7 @@
 | 日期 | 这一期能带走什么 | 打开 |
 |---|---|---|
 | 常青 | 通用四段式提示词骨架 | [复制提示词](https://kabuda2004.github.io/ai-personal-kit/#00-%E9%80%9A%E7%94%A8%E5%9B%9B%E6%AE%B5%E5%BC%8F%E9%AA%A8%E6%9E%B6) · [原文件](prompts/00-%E9%80%9A%E7%94%A8%E5%9B%9B%E6%AE%B5%E5%BC%8F%E9%AA%A8%E6%9E%B6.md) |
+| 2026-12-26 | 年底账单对账与找漏钱提示词 | [复制提示词](https://kabuda2004.github.io/ai-personal-kit/#bill-reconcile) · [原文件](prompts/2026-12-26-bill-reconcile.md) |
 <!-- KIT-LIST:END -->
 
 这里是「个人 AI 实战」栏目的**交付物仓库**：每期给读者的、可直接复制粘贴的提示词，以及能直接下载的模板、清单和小工具。
