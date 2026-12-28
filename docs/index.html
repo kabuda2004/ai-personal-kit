@@ -37,7 +37,7 @@ footer{font-size:12px;color:var(--muted);text-align:center;padding:10px 0 30px}
 <body>
 <header><div class="in"><h1>个人 AI 实战 · 拿来就用</h1><p>每期一个能直接用的 AI 工具包。点「复制提示词」，粘贴到你的 AI 对话框。</p></div></header>
 <main>
-<p class="note">共 3 期 · 新的一期在最上面 · 复制后把【方括号】换成自己的内容即可 · 仓库：<a href="https://github.com/kabuda2004/ai-personal-kit">github.com/kabuda2004/ai-personal-kit</a></p>
+<p class="note">共 4 期 · 新的一期在最上面 · 复制后把【方括号】换成自己的内容即可 · 仓库：<a href="https://github.com/kabuda2004/ai-personal-kit">github.com/kabuda2004/ai-personal-kit</a></p>
 <article class="card" id="00-通用四段式骨架" data-slug="00-通用四段式骨架">
   <div class="meta"><span class="tag">提示词</span><span class="date">常青</span></div>
   <h2>通用四段式提示词骨架</h2>
@@ -61,6 +61,36 @@ footer{font-size:12px;color:var(--muted);text-align:center;padding:10px 0 30px}
   
   
   <p class="links"><a href="https://github.com/kabuda2004/ai-personal-kit/blob/main/prompts/00-%E9%80%9A%E7%94%A8%E5%9B%9B%E6%AE%B5%E5%BC%8F%E9%AA%A8%E6%9E%B6.md">GitHub 原文件</a> · <a href="https://raw.githubusercontent.com/kabuda2004/ai-personal-kit/main/prompts/00-%E9%80%9A%E7%94%A8%E5%9B%9B%E6%AE%B5%E5%BC%8F%E9%AA%A8%E6%9E%B6.md">Raw</a></p>
+</article>
+<article class="card" id="meeting-minutes-flow" data-slug="meeting-minutes-flow">
+  <div class="meta"><span class="tag">提示词</span><span class="date">2026-12-28</span></div>
+  <h2>会议纪要四步流程：转写稿变决议与待办</h2>
+  <p class="scene">每周要开例会、会后要整理纪要并追待办的行政、运营、项目助理</p>
+  <div class="prompt-box">
+    <pre class="prompt" id="p-meeting-minutes-flow">你是我的会议纪要助理，只依据我给的材料；缺的信息标【待确认】，不要猜。
+【会议信息】
+主题：【会议主题】
+日期：【会议日期】
+参会人：【姓名/角色】
+【材料】
+&quot;&quot;&quot;
+【粘贴转写稿或会议记录原文】
+&quot;&quot;&quot;
+【任务】整理成一份可直接发群的会议纪要，分四块：
+1. 三句话结论：定了什么、没定什么。
+2. 已定决议：只写明确拍板的事，每条一句话，附依据原句。
+3. 待办清单：事项｜负责人｜截止日期｜验收标准，最多10条。
+4. 未决事项：没拍板、需下次确认的问题，写清还缺什么。
+【规则】
+- 口头提议、假设、“再想想”不算决议，放进未决事项。
+- 人名、金额、日期必须与原文一致；缺的标【待确认】。
+- 不合并两条待办，不写空话，不把口语润色成官话。
+【验收】输出前逐条对照自查，最后一行写：还需要我确认什么。</pre>
+    <button class="copy" type="button" onclick="copyPrompt('p-meeting-minutes-flow', this)">复制提示词</button>
+  </div>
+  <details><summary>看合格输出示例 / 验收标准</summary><pre class="sample">跑对了长这样：开头三句话给结论；已定决议每条附一句原文依据；待办清单每行都有「事项｜负责人｜截止日期｜验收标准」，缺的写【待确认】；未决事项单列；最后一行说明还需要你补什么。验收标准：抽 3 条人名、金额、日期回转写稿核对，对不上或原文没有的，应显示【待确认】而不是编出来的内容。</pre></details>
+  <details><summary>常见跑偏与修正（3 条）</summary><ul><li>把口头提议当决议：AI 把“再研究看看”写成了已定事项——提示词里保留“口头提议、假设不算决议”，发出前先核对已定决议那一段。</li><li>人名和日期被“补全”：为显得完整，AI 自己填了负责人或期限——缺的必须显示【待确认】，发出的版本要逐条回原稿核对。</li><li>转写稿太长一次全贴、或直接贴涉密内容——只贴这场会的片段，先确认录音已征得与会者同意、敏感信息已脱敏，或改用公司内部工具。</li></ul></details>
+  <p class="links"><a href="https://github.com/kabuda2004/ai-personal-kit/blob/main/prompts/2026-12-28-meeting-minutes-flow.md">GitHub 原文件</a> · <a href="https://raw.githubusercontent.com/kabuda2004/ai-personal-kit/main/prompts/2026-12-28-meeting-minutes-flow.md">Raw</a></p>
 </article>
 <article class="card" id="prompt-four-parts" data-slug="prompt-four-parts">
   <div class="meta"><span class="tag">提示词</span><span class="date">2026-12-27</span></div>
