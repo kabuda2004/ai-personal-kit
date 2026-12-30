@@ -37,7 +37,7 @@ footer{font-size:12px;color:var(--muted);text-align:center;padding:10px 0 30px}
 <body>
 <header><div class="in"><h1>个人 AI 实战 · 拿来就用</h1><p>每期一个能直接用的 AI 工具包。点「复制提示词」，粘贴到你的 AI 对话框。</p></div></header>
 <main>
-<p class="note">共 5 期 · 新的一期在最上面 · 复制后把【方括号】换成自己的内容即可 · 仓库：<a href="https://github.com/kabuda2004/ai-personal-kit">github.com/kabuda2004/ai-personal-kit</a></p>
+<p class="note">共 6 期 · 新的一期在最上面 · 复制后把【方括号】换成自己的内容即可 · 仓库：<a href="https://github.com/kabuda2004/ai-personal-kit">github.com/kabuda2004/ai-personal-kit</a></p>
 <article class="card" id="00-通用四段式骨架" data-slug="00-通用四段式骨架">
   <div class="meta"><span class="tag">提示词</span><span class="date">常青</span></div>
   <h2>通用四段式提示词骨架</h2>
@@ -61,6 +61,31 @@ footer{font-size:12px;color:var(--muted);text-align:center;padding:10px 0 30px}
   
   
   <p class="links"><a href="https://github.com/kabuda2004/ai-personal-kit/blob/main/prompts/00-%E9%80%9A%E7%94%A8%E5%9B%9B%E6%AE%B5%E5%BC%8F%E9%AA%A8%E6%9E%B6.md">GitHub 原文件</a> · <a href="https://raw.githubusercontent.com/kabuda2004/ai-personal-kit/main/prompts/00-%E9%80%9A%E7%94%A8%E5%9B%9B%E6%AE%B5%E5%BC%8F%E9%AA%A8%E6%9E%B6.md">Raw</a></p>
+</article>
+<article class="card" id="podcast-show-notes" data-slug="podcast-show-notes">
+  <div class="meta"><span class="tag">提示词</span><span class="date">2026-12-30</span></div>
+  <h2>AI 播客后期：把逐字稿变成节目笔记与封面文案</h2>
+  <p class="scene">已经录完一期播客、手里有逐字稿或转写稿，但不想再花一小时写 shownotes、章节时间轴和封面文案的个人主播</p>
+  <div class="prompt-box">
+    <pre class="prompt" id="p-podcast-show-notes">你是我的播客后期编辑，只依据我贴的逐字稿整理，不编造内容。
+【节目名】【本期主题】【本期时长】【我的听众】
+【逐字稿】
+&quot;&quot;&quot;
+【粘贴完整逐字稿或时间轴文字稿】
+&quot;&quot;&quot;
+【任务】按下面五块输出，每块不超过5行：
+1. 单集标题：给3个候选，每个不超过20字，不夸张。
+2. 三句话概述：每句一句话，不用行话。
+3. 章节时间轴：列出3-6个时间点（mm:ss）+标题；粗精度，找不到出处就标“待核对”。
+4. 关键要点：3条，每条用一句大白话，附对应章节。
+5. 封面文案：一句主标题（≤8字）+一句副标题（≤12字）+一个画面描述（≤20字）。
+【不要做】不要添加逐字稿里没有的数字、人名、观点；不要写“本期干货满满”。
+【验收】每一条都能在逐字稿中找到对应段落，否则删除或标“待核对”。</pre>
+    <button class="copy" type="button" onclick="copyPrompt('p-podcast-show-notes', this)">复制提示词</button>
+  </div>
+  <details><summary>看合格输出示例 / 验收标准</summary><pre class="sample">跑对了长这样：单集标题 3 个候选都 ≤20 字；三句话概述每句一句大白话；章节时间轴 3-6 条，时间点标 mm:ss，出处找不到的明确写「待核对」；关键要点 3 条并对应到具体章节；封面文案给 1 句主标题（≤8 字）、1 句副标题（≤12 字）和 1 句画面描述（≤20 字）。验收标准：随机抽 2 个时间点和 1 条要点回逐字稿核对，必须在对应位置找得到。</pre></details>
+  <details><summary>常见跑偏与修正（3 条）</summary><ul><li>时间轴直接照抄不核对：AI 换算 mm:ss 容易漂移，听一遍或对照转写时间戳校一遍，找不到出处的按「待核对」处理。</li><li>让 AI 顺手写成推广文案：标题和概述会变得夸张、加逐字稿里没有的观点，提示词里保留「不编造内容」和「不要写本期干货满满」。</li><li>把封面文案直接交给 AI 生图工具出字：中文文字常写错或截断，AI 只负责出主副标题与画面描述，字回剪映等工具里自己排。</li></ul></details>
+  <p class="links"><a href="https://github.com/kabuda2004/ai-personal-kit/blob/main/prompts/2026-12-30-podcast-show-notes.md">GitHub 原文件</a> · <a href="https://raw.githubusercontent.com/kabuda2004/ai-personal-kit/main/prompts/2026-12-30-podcast-show-notes.md">Raw</a></p>
 </article>
 <article class="card" id="three-pass-reading" data-slug="three-pass-reading">
   <div class="meta"><span class="tag">提示词</span><span class="date">2026-12-29</span></div>

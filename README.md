@@ -8,6 +8,7 @@
 | 日期 | 这一期能带走什么 | 打开 |
 |---|---|---|
 | 常青 | 通用四段式提示词骨架 | [复制提示词](https://kabuda2004.github.io/ai-personal-kit/#00-%E9%80%9A%E7%94%A8%E5%9B%9B%E6%AE%B5%E5%BC%8F%E9%AA%A8%E6%9E%B6) · [原文件](prompts/00-%E9%80%9A%E7%94%A8%E5%9B%9B%E6%AE%B5%E5%BC%8F%E9%AA%A8%E6%9E%B6.md) |
+| 2026-12-30 | AI 播客后期：把逐字稿变成节目笔记与封面文案 | [复制提示词](https://kabuda2004.github.io/ai-personal-kit/#podcast-show-notes) · [原文件](prompts/2026-12-30-podcast-show-notes.md) |
 | 2026-12-29 | 三遍提问法：用 AI 陪读一本难书 | [复制提示词](https://kabuda2004.github.io/ai-personal-kit/#three-pass-reading) · [原文件](prompts/2026-12-29-three-pass-reading.md) |
 | 2026-12-28 | 会议纪要四步流程：转写稿变决议与待办 | [复制提示词](https://kabuda2004.github.io/ai-personal-kit/#meeting-minutes-flow) · [原文件](prompts/2026-12-28-meeting-minutes-flow.md) |
 | 2026-12-27 | 四段式提示词：会议记录变待办清单 | [复制提示词](https://kabuda2004.github.io/ai-personal-kit/#prompt-four-parts) · [原文件](prompts/2026-12-27-prompt-four-parts.md) |
