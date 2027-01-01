@@ -37,7 +37,7 @@ footer{font-size:12px;color:var(--muted);text-align:center;padding:10px 0 30px}
 <body>
 <header><div class="in"><h1>个人 AI 实战 · 拿来就用</h1><p>每期一个能直接用的 AI 工具包。点「复制提示词」，粘贴到你的 AI 对话框。</p></div></header>
 <main>
-<p class="note">共 7 期 · 新的一期在最上面 · 复制后把【方括号】换成自己的内容即可 · 仓库：<a href="https://github.com/kabuda2004/ai-personal-kit">github.com/kabuda2004/ai-personal-kit</a></p>
+<p class="note">共 8 期 · 新的一期在最上面 · 复制后把【方括号】换成自己的内容即可 · 仓库：<a href="https://github.com/kabuda2004/ai-personal-kit">github.com/kabuda2004/ai-personal-kit</a></p>
 <article class="card" id="00-通用四段式骨架" data-slug="00-通用四段式骨架">
   <div class="meta"><span class="tag">提示词</span><span class="date">常青</span></div>
   <h2>通用四段式提示词骨架</h2>
@@ -61,6 +61,30 @@ footer{font-size:12px;color:var(--muted);text-align:center;padding:10px 0 30px}
   
   
   <p class="links"><a href="https://github.com/kabuda2004/ai-personal-kit/blob/main/prompts/00-%E9%80%9A%E7%94%A8%E5%9B%9B%E6%AE%B5%E5%BC%8F%E9%AA%A8%E6%9E%B6.md">GitHub 原文件</a> · <a href="https://raw.githubusercontent.com/kabuda2004/ai-personal-kit/main/prompts/00-%E9%80%9A%E7%94%A8%E5%9B%9B%E6%AE%B5%E5%BC%8F%E9%AA%A8%E6%9E%B6.md">Raw</a></p>
+</article>
+<article class="card" id="post-work-validation" data-slug="post-work-validation">
+  <div class="meta"><span class="tag">提示词</span><span class="date">2027-01-01</span></div>
+  <h2>下班两小时需求验证：判断、最小交付物与 4 周验证表</h2>
+  <p class="scene">想在业余时间用 AI 做一个能赚钱的小工具或小服务，但不想先辞职、不想先买课，需要先判断一个需求值不值得试 4 周的个人</p>
+  <div class="prompt-box">
+    <pre class="prompt" id="p-post-work-validation">【角色】你是需求验证教练，只按事实和数字判断，不替我打鸡血。
+【输入】我观察到的重复动作：【写一件事】；
+谁在做：【人/行业】；每周次数：【N】；每次耗时：【N】分钟；
+现在怎么解决：【工具或人工】；有人付过钱吗：【有/没有/不知道】。
+【步骤】
+1. 判断这是不是高频刚需：不满足就直说，并给出更窄的切口；
+2. 写出最小可售交付物：一个输入、一个输出、一句话说清；
+3. 设计定价与首单渠道：只允许写我现有的圈子或平台；
+4. 给出 4 周验证表：每周做什么、花多久、看哪个数字、什么情况停；
+5. 列出 AI 能做哪几步、人必须守哪几步。
+【输出】一页纸：判断、交付物、定价、首单渠道、4 周表、停止线。
+【不要做】不编造收入数据；不推荐买课和付费工具；
+不承诺赚钱；不建议辞职；不碰医疗诊断和荐股。</pre>
+    <button class="copy" type="button" onclick="copyPrompt('p-post-work-validation', this)">复制提示词</button>
+  </div>
+  <details><summary>看合格输出示例 / 验收标准</summary><pre class="sample">合格输出示例：先给判断——按你给的数据，这件事是每周刚需还是伪需求，值不值得试 4 周；再给最小交付物（一个输入、一个输出、一句话）、具体价格区间与 2 个你现有圈子里能触达的首单渠道；最后是一张 4 周表，写清每周做什么、看哪个数字、什么情况停，以及 AI 做哪几步、人守哪几步。验收标准：4 周表里的每个数字你都能自己算出来；输出里没有「月入过万」这类承诺；如果数据不足，它会明确写「信息不够，先补哪 2 条」。</pre></details>
+  <details><summary>常见跑偏与修正（3 条）</summary><ul><li>把「AI 能做什么」当需求，结果做出来的东西没人用。改法：先写清谁每周在做、做错会亏多少钱，再写 AI 的步骤。</li><li>免费期拖太久，迟迟不收费。改法：第一周就挂价，把 7 个付费用户当绿灯；一周没人付钱就换事，别改字体。</li><li>只记收入不记单次成本，越忙越亏。改法：在日志里记每次调用的 token 和钱，再设每日花费上限。</li></ul></details>
+  <p class="links"><a href="https://github.com/kabuda2004/ai-personal-kit/blob/main/prompts/2027-01-01-post-work-validation.md">GitHub 原文件</a> · <a href="https://raw.githubusercontent.com/kabuda2004/ai-personal-kit/main/prompts/2027-01-01-post-work-validation.md">Raw</a></p>
 </article>
 <article class="card" id="home-wifi-check" data-slug="home-wifi-check">
   <div class="meta"><span class="tag">提示词</span><span class="date">2026-12-31</span></div>
