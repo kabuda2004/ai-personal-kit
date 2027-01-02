@@ -8,6 +8,7 @@
 | 日期 | 这一期能带走什么 | 打开 |
 |---|---|---|
 | 常青 | 通用四段式提示词骨架 | [复制提示词](https://kabuda2004.github.io/ai-personal-kit/#00-%E9%80%9A%E7%94%A8%E5%9B%9B%E6%AE%B5%E5%BC%8F%E9%AA%A8%E6%9E%B6) · [原文件](prompts/00-%E9%80%9A%E7%94%A8%E5%9B%9B%E6%AE%B5%E5%BC%8F%E9%AA%A8%E6%9E%B6.md) |
+| 2027-01-02 | AI 研究助手挑法：一页研究委托书（含必核数字与挑工具检查表） | [复制提示词](https://kabuda2004.github.io/ai-personal-kit/#research-tools) · [原文件](prompts/2027-01-02-research-tools.md) |
 | 2027-01-01 | 下班两小时需求验证：判断、最小交付物与 4 周验证表 | [复制提示词](https://kabuda2004.github.io/ai-personal-kit/#post-work-validation) · [原文件](prompts/2027-01-01-post-work-validation.md) |
 | 2026-12-31 | WorkBuddy 家庭网络体检：四类检查与前后对比提示词 | [复制提示词](https://kabuda2004.github.io/ai-personal-kit/#home-wifi-check) · [原文件](prompts/2026-12-31-home-wifi-check.md) |
 | 2026-12-30 | AI 播客后期：把逐字稿变成节目笔记与封面文案 | [复制提示词](https://kabuda2004.github.io/ai-personal-kit/#podcast-show-notes) · [原文件](prompts/2026-12-30-podcast-show-notes.md) |
